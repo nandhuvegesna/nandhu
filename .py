@@ -1,7 +1,7 @@
 a=72
 
 
-if a >= 90:
+if a >= 40:
     print("Grade: A")
 elif a >= 75:
     print("Grade: B")
